@@ -3,7 +3,7 @@
   "name": "interfaces",
   "group": "net.thenextlvl",
   "license": "GPL-3.0-or-later",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "java": 25,
   "target": 21,
   "url": "https://github.com/TheNextLvl-net/interfaces",
