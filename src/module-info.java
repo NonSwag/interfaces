@@ -12,6 +12,7 @@ module net.thenextlvl.interfaces {
     requires net.kyori.adventure.text.logger.slf4j;
     requires net.kyori.adventure.text.minimessage;
     requires org.slf4j;
+    requires paper.api;
 
     requires static org.jetbrains.annotations;
     requires static org.jspecify;
