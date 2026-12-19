@@ -15,6 +15,7 @@ public sealed interface PaginatedSession extends InterfaceSession permits Simple
      * @return the paginated interface
      * @since 0.3.0
      */
+    @Override
     @Contract(pure = true)
     PaginatedInterface<?> getInterface();
 

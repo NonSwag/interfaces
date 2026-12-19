@@ -19,7 +19,7 @@ public final class AmountItemParser implements DynamicItemParser<JsonPrimitive> 
     public BiFunction<ItemStack, RenderContext, ItemStack> parse(final JsonPrimitive element, final ParserContext context) {
         final var expression = element.getAsString();
         return (itemStack, renderContext) -> {
-            itemStack.setAmount((int) ArithmeticsParser.parser().evaluate(expression, renderContext)); 
+            itemStack.setAmount((int) ArithmeticsParser.parser().evaluate(expression, renderContext));
             return itemStack;
         };
     }

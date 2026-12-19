@@ -163,7 +163,7 @@ sealed public interface Layout permits SimpleLayout {
         /**
          * Sets a mask for the layout.
          *
-         * @param mask        the character to mask
+         * @param mask     the character to mask
          * @param renderer the renderer to use for masking
          * @return this builder
          * @since 0.1.0

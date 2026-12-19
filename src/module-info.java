@@ -8,10 +8,9 @@ module net.thenextlvl.interfaces {
     requires com.google.common;
     requires com.google.errorprone.annotations;
     requires com.google.gson;
+    requires net.kyori.adventure.api;
+    requires net.kyori.adventure.text.logger.slf4j;
     requires net.kyori.adventure.text.minimessage;
-    requires net.kyori.adventure;
-    requires net.kyori.examination.api;
-    requires org.bukkit;
     requires org.slf4j;
 
     requires static org.jetbrains.annotations;

@@ -50,6 +50,7 @@ final class SimpleClick {
         }
     }
 
+    // jpm-ignore lint/style/OptionalUsedAsFieldOrParameterType: avoids unnecessary code
     record Keyboard(ClickType type, OptionalInt number) implements Click.Keyboard {
         @Override
         public boolean drop() {
